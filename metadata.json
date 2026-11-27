@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Connect with learners taking the same course at your exact weekly pace so your group stays accountable and finishes on schedule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
